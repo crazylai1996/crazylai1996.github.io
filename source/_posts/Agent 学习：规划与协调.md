@@ -185,7 +185,7 @@ def spawn_sub_agent(description: str) -> str:
 
 ```mermaid
 flowchart TD
-    S["启动扫描 skills/ 并构建 SYSTEM"] -.-> M
+    S["启动扫描 skills/ 并构建系统提示词"] -.-> M
     U["用户输入"] ----> M["messages"]
     M --> Rem{"rounds_since_todo >= 3?"}
     Rem -- "是" --> Inject["注入更新待办提醒并归零计数"]
